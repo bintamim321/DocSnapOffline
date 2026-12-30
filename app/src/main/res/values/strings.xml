@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DocSnap Offline</string>
+    <string name="ocr_notification_channel">Offline OCR Queue</string>
+    <string name="ocr_notification_title">Processing documents offline</string>
+</resources>
